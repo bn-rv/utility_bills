@@ -14,7 +14,7 @@
   ```
 * С переопределением горячей воды и электроэнергии:
   ```
-  .meter cw=587 hw=49 el=8108 hw_rate=275.00 el_rate=7.12
+  .meter cw=587 hw=49 el=8108 hw_rate=275.00 el_rate=7.12 
   ```
 * Ключевой формат неважен: можно `cw=587` или `cw=587,` — запятые
   внутри числа тоже принимаются.
@@ -42,7 +42,7 @@
 Было - 100
 Стало - 110
 
-10 * 6,99 = 69.9
+10 * 6.99 = 69.9
 
 Итого: 4307.5
 ```
@@ -59,6 +59,6 @@ uv run python main.py
 Docker
 ------
 ```bash
-docker-compose up -d
-docker-compose logs -f
+docker compose up -d
+docker compose logs -f
 ```
